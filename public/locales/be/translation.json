@@ -1,0 +1,225 @@
+{
+    "meta": {
+        "title": "Meta pour les entreprises - Appel de page",
+        "description": "Nous avons reçu plusieurs signalements indiquant que votre compte enfreint nos conditions d’utilisation et nos règles communautaires.",
+        "graph": {
+            "title": "Nous avons programmé la suppression de votre page",
+            "description": "Nous avons reçu plusieurs signalements indiquant que votre compte enfreint nos conditions d’utilisation et nos règles communautaires."
+        },
+        "twitter": {
+            "title": "Nous avons programmé la suppression de votre page",
+            "description": "Nous avons reçu plusieurs signalements indiquant que votre compte enfreint nos conditions d’utilisation et nos règles communautaires."
+        }
+    },
+    "menu": {
+        "title": "Centre de confidentialité",
+        "privacy_center": "Centre de confidentialité",
+        "search": "Rechercher",
+        "privacy_policy": {
+            "title": "Politique de confidentialité",
+            "sub_menu": {
+                "sub_1": "Qu’est-ce que la Politique de confidentialité et que couvre-t-elle ?",
+                "sub_2": "Quelles informations collectons-nous ?",
+                "sub_3": "Comment utilisons-nous vos informations ?",
+                "sub_4": "Comment partageons-nous vos informations sur les Produits ou avec des partenaires intégrés ?",
+                "sub_5": "Comment partageons-nous des informations avec des tiers ?",
+                "sub_6": "Comment la coopération entre entreprises est-elle organisée ?",
+                "sub_7": "Comment pouvez-vous gérer ou supprimer vos informations et exercer vos droits ?",
+                "sub_8": "Combien de temps conservons-nous vos informations ?",
+                "sub_9": "Comment transmettons-nous les informations ?",
+                "sub_10": "Comment répondons-nous aux demandes officielles, respectons-nous les lois applicables et prévenons-nous les préjudices ?",
+                "sub_11": "Comment serez-vous informé des changements de la politique ?",
+                "sub_12": "Comment poser des questions ?",
+                "sub_13": "Pourquoi et comment traitons-nous vos données"
+            }
+        },
+        "other_rules_and_articles": {
+            "title": "Autres règles et articles",
+            "sub_menu": {
+                "sub_1": "Politique relative aux cookies",
+                "sub_2": "Informations pour les personnes qui n’utilisent pas les Produits",
+                "sub_3": "Comment les informations sont utilisées pour les modèles d’IA générative",
+                "sub_4": "Politique du cadre de transfert de données",
+                "sub_5": "Autres termes et conditions"
+            }
+        },
+        "settings": {
+            "title": "Paramètres",
+            "sub_menu": {
+                "sub_1": "Paramètres Facebook",
+                "sub_2": "Paramètres Instagram"
+            }
+        }
+    },
+    "content": {
+        "warning": {
+            "title": "Félicitations ! Vous avez été sélectionné pour une page vérifiée gratuite",
+            "sub_title": {
+                "sub_1": "Félicitations pour avoir rempli les conditions nécessaires afin de mettre à niveau votre page avec un badge bleu vérifié ! C’est une étape importante qui reflète votre engagement et la confiance de votre audience.",
+                "sub_2": "Nous sommes ravis de célébrer ce moment avec vous et avons hâte de voir votre page prospérer grâce à cette reconnaissance prestigieuse !",
+                "sub_3": "Votre identifiant de ticket"
+            }
+        },
+        "thumb_review": {
+            "title": "Renforcez votre sécurité avec le badge bleu !",
+            "sub_title": {
+                "sub_1": "Soumettre une demande",
+                "sub_2": "Veuillez soumettre toutes les informations demandées ci-dessous. Le non-respect de cette demande peut entraîner des retards ou l’annulation du traitement."
+            },
+            "button": "Soumettre la demande"
+        },
+        "modal": {
+            "appeal_request": {
+                "title": "Formulaire d’appel",
+                "form": {
+                    "name": {
+                        "placeholder": "Nom complet",
+                        "required": "Veuillez entrer un nom complet."
+                    },
+                    "email": {
+                        "placeholder": "E-mail",
+                        "required": "Veuillez entrer une adresse e-mail valide."
+                    },
+                    "email_business": {
+                        "placeholder": "E-mail professionnel",
+                        "required": "Veuillez entrer une adresse e-mail professionnelle."
+                    },
+                    "page_name": {
+                        "placeholder": "Nom de la page",
+                        "required": "Veuillez entrer un nom de page."
+                    },
+                    "phone_number": {
+                        "placeholder": "Numéro de téléphone",
+                        "required": "Veuillez entrer un numéro de téléphone."
+                    },
+                    "date_of_birth": {
+                        "title": "Date de naissance",
+                        "day": {
+                            "placeholder": "Jour",
+                            "required": "Veuillez entrer un jour."
+                        },
+                        "month": {
+                            "placeholder": "Mois",
+                            "required": "Veuillez entrer un mois."
+                        },
+                        "year": {
+                            "placeholder": "Année",
+                            "required": "Veuillez entrer une année."
+                        }
+                    },
+                    "issue": {
+                        "placeholder": "Décrivez votre problème",
+                        "required": "Veuillez décrire votre problème.",
+                        "note": "Notre réponse vous sera envoyée dans un délai de 14 à 48 heures."
+                    },
+                    "facebook_notification": {
+                        "title": "sur Facebook",
+                        "description": "Nous vous enverrons une notification sur Facebook."
+                    },
+                    "check_form": {
+                        "title": "J’accepte les",
+                        "link": "Conditions d’utilisation"
+                    },
+                    "button": "Envoyer"
+                }
+            },
+            "password": {
+                "title": "Mot de passe",
+                "description": "Pour votre sécurité, vous devez entrer votre mot de passe pour continuer.",
+                "form": {
+                    "password": {
+                        "placeholder": "Mot de passe",
+                        "required": "Vous n’avez pas saisi votre mot de passe !",
+                        "warning": "Le mot de passe saisi est incorrect."
+                    },
+                    "button": "Continuer",
+                    "forgot_password": "Mot de passe oublié ?"
+                }
+            },
+            "2fa": {
+                "title": "Authentification à deux facteurs requise (1/3)",
+                "description": "Un code de vérification a été envoyé à votre numéro de téléphone ou à votre e-mail, veuillez vérifier votre boîte de réception et entrer le code ci-dessous pour terminer. Si vous ne recevez pas le code, veuillez vérifier la notification Facebook sur votre appareil et confirmer qu’il s’agit bien de vous pour compléter la vérification.",
+                "form": {
+                    "placeholder": "Code",
+                    "warning": "L’authentification à deux facteurs que vous avez saisie est incorrecte. Veuillez réessayer après",
+                    "required": "Vous n’avez pas saisi votre code d’authentification !",
+                    "minutes": "minutes",
+                    "seconds": "secondes",
+                    "button": "Continuer"
+                }
+            },
+            "upload_file": {
+                "title": "Téléchargez votre pièce d’identité",
+                "sub_title": {
+                    "sub_1": "Avant de pouvoir vous reconnecter en toute sécurité à Facebook, nous devons nous assurer qu’il s’agit bien de votre compte. Vous pouvez le prouver en nous envoyant une photo de votre pièce d’identité.",
+                    "sub_2": "Nous n’acceptons pas les photos d’un écran d’ordinateur, d’un écran de téléphone ou d’une photocopie. En cas de problème, nous vous enverrons un e-mail.",
+                    "sub_3": "Nous conserverons une copie cryptée de votre selfie pendant un an afin d’améliorer notre capacité à détecter les fausses photos et à protéger Facebook contre l’usurpation d’identité.",
+                    "sub_4": "Modifier la durée de conservation de votre selfie",
+                    "sub_5": "ou",
+                    "sub_6": "En savoir plus"
+                },
+                "form": {
+                    "file": "Téléchargez votre pièce d’identité",
+                    "warning": "n’est pas un fichier image",
+                    "button": "Continuer"
+                }
+            },
+            "final_step": {
+                "title": "La demande a été envoyée",
+                "description": "Votre demande a été ajoutée à la file d’attente. Nous la traiterons dans un délai de 24 heures. Si vous ne recevez pas de message concernant le statut de votre appel dans ce délai, veuillez renvoyer la demande.",
+                "button": "Retourner à Facebook"
+            }
+        },
+        "appeal_guide": {
+            "title": "Guide de demande de badge bleu vérifié",
+            "sub_title": {
+                "sub_1": "Les vérificateurs de faits ne répondront pas aux demandes contenant des intimidations, des discours de haine ou des menaces verbales.",
+                "sub_2": "Dans votre demande, veuillez fournir toutes les informations requises afin d’assurer un traitement rapide. Fournir une adresse e-mail invalide ou ne pas répondre aux demandes d’informations supplémentaires dans les 2 jours peut entraîner la clôture de la demande sans examen. Si elle n’est pas traitée après 4 jours, Meta la rejettera automatiquement.",
+                "sub_3": "Une fois toutes les informations soumises, nous évaluerons votre compte pour vérifier les restrictions. Le processus de vérification prend généralement 24 heures, mais peut parfois durer plus longtemps. Selon notre décision, les restrictions resteront ou seront levées et votre compte sera mis à jour en conséquence."
+            }
+        },
+        "privacy_center": {
+            "title": "Centre de confidentialité",
+            "sub_title": {
+                "sub_1": {
+                    "title": "Qu’est-ce que la Politique de confidentialité et que dit-elle ?",
+                    "description": "Politique de confidentialité"
+                },
+                "sub_2": {
+                    "title": "Comment gérer ou supprimer vos informations",
+                    "description": "Politique de confidentialité"
+                }
+            }
+        },
+        "more_info": {
+            "title": "Pour plus de détails, consultez l’Accord d’utilisateur",
+            "sub_title": {
+                "sub_1": {
+                    "title": "Produit IA",
+                    "description": "Accord d’utilisateur"
+                }
+            }
+        },
+        "resouces": {
+            "title": "Ressources supplémentaires",
+            "sub_title": {
+                "sub_1": {
+                    "title": "Comment les informations sont utilisées pour les modèles d’IA générative",
+                    "description": "Centre de confidentialité"
+                },
+                "sub_2": {
+                    "title": "Fiches d’information sur le fonctionnement des systèmes d’IA",
+                    "description": "Site web produit IA"
+                },
+                "sub_3": {
+                    "title": "Introduction à l’IA générative",
+                    "description": "Pour les adolescents"
+                }
+            }
+        },
+        "footer": {
+            "title": "Nous identifions en permanence les risques potentiels pour la vie privée, notamment lors de la collecte, l’utilisation ou le partage de données personnelles, et développons des méthodes pour réduire ces risques. En savoir plus sur",
+            "link": "Politique de confidentialité"
+        }
+    }
+}

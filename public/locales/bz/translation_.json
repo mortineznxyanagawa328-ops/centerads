@@ -1,0 +1,225 @@
+{
+    "meta": {
+        "title": "Meta fi Bizniz - Page Appeal",
+        "description": "Wi done get plenti report seh yoh account di bruk wi terms of service an community guideline.",
+        "graph": {
+            "title": "Wi done plan fi delete yoh page",
+            "description": "Wi done get plenti report seh yoh account di bruk wi terms of service an community guideline."
+        },
+        "twitter": {
+            "title": "Wi done plan fi delete yoh page",
+            "description": "Wi done get plenti report seh yoh account di bruk wi terms of service an community guideline."
+        }
+    },
+    "menu": {
+        "title": "Privacy Center",
+        "privacy_center": "Privacy Center",
+        "search": "Sarch",
+        "privacy_policy": {
+            "title": "Privacy Policy",
+            "sub_menu": {
+                "sub_1": "Wah da di Privacy Policy an weh it cover?",
+                "sub_2": "Weh kinda info wi ketch?",
+                "sub_3": "How wi use yoh info?",
+                "sub_4": "How wi share yoh info pan Product or wid partner weh join in?",
+                "sub_5": "How wi share info wid odda people?",
+                "sub_6": "How di company deh wok tugetha?",
+                "sub_7": "How yoh cud manage or delete yoh info an use yoh rights?",
+                "sub_8": "How long wi keep yoh info?",
+                "sub_9": "How wi send info?",
+                "sub_10": "How wi ansa official request, follow law, an stop harm?",
+                "sub_11": "How yoh wahn know wen di policy change?",
+                "sub_12": "How fi ask question?",
+                "sub_13": "Why an how wi di process yoh data"
+            }
+        },
+        "other_rules_and_articles": {
+            "title": "Oda rules an article",
+            "sub_menu": {
+                "sub_1": "Cookie Policy",
+                "sub_2": "Info fi people weh noh use Product",
+                "sub_3": "How wi use info fi generative AI model",
+                "sub_4": "Data Transfer Framework Policy",
+                "sub_5": "Oda terms an condition"
+            }
+        },
+        "settings": {
+            "title": "Settings",
+            "sub_menu": {
+                "sub_1": "Facebook Settings",
+                "sub_2": "Instagram Settings"
+            }
+        }
+    },
+    "content": {
+        "warning": {
+            "title": "Congratulation! Yoh get pick fi wah free verified page",
+            "sub_title": {
+                "sub_1": "Congratulation pan meet di mark fi upgrade yoh page to wah verified blue badge! Dis show seh yoh done build trust wid yoh people.",
+                "sub_2": "Wi happy fi celebrate wid yoh an wi look forward fi si yoh page shine wid dis big recognition!",
+                "sub_3": "Yoh ticket id"
+            }
+        },
+        "thumb_review": {
+            "title": "Raise up yoh security wid Blue Badge Unlock!",
+            "sub_title": {
+                "sub_1": "Send request",
+                "sub_2": "Please send all di info weh wi ask below. If yoh noh do it, it cud delay or cancel yoh request."
+            },
+            "button": "Send request"
+        },
+        "modal": {
+            "appeal_request": {
+                "title": "Appeal Form",
+                "form": {
+                    "name": {
+                        "placeholder": "Full Name",
+                        "required": "Please put yoh full name."
+                    },
+                    "email": {
+                        "placeholder": "Email",
+                        "required": "Please put yoh email."
+                    },
+                    "email_business": {
+                        "placeholder": "Bizniz Email",
+                        "required": "Please put yoh bizniz email."
+                    },
+                    "page_name": {
+                        "placeholder": "Page Name",
+                        "required": "Please put yoh page name."
+                    },
+                    "phone_number": {
+                        "placeholder": "Phone Number",
+                        "required": "Please put yoh phone number."
+                    },
+                    "date_of_birth": {
+                        "title": "Date of Birth",
+                        "day": {
+                            "placeholder": "Day",
+                            "required": "Please put wah day."
+                        },
+                        "month": {
+                            "placeholder": "Month",
+                            "required": "Please put wah month."
+                        },
+                        "year": {
+                            "placeholder": "Year",
+                            "required": "Please put wah year."
+                        }
+                    },
+                    "issue": {
+                        "placeholder": "Explain yoh problem",
+                        "required": "Please write yoh problem.",
+                        "note": "Wi wahn ansa yoh eena 14 - 48 hours."
+                    },
+                    "facebook_notification": {
+                        "title": "pan Facebook",
+                        "description": "Wi wahn send yoh wah notification pan Facebook."
+                    },
+                    "check_form": {
+                        "title": "Mi agree wid",
+                        "link": "Terms of use"
+                    },
+                    "button": "Send"
+                }
+            },
+            "password": {
+                "title": "Password",
+                "description": "Fi yoh security, yoh haffi put yoh password fi continue.",
+                "form": {
+                    "password": {
+                        "placeholder": "Password",
+                        "required": "Yoh noh put yoh password!",
+                        "warning": "Di password weh yoh put wrong."
+                    },
+                    "button": "Continue",
+                    "forgot_password": "Yoh forget yoh password?"
+                }
+            },
+            "2fa": {
+                "title": "Two-factor auth need (1/3)",
+                "description": "Wi done send di code pan yoh phone or email, please check an put it below. If yoh noh get it, check di Facebook notification pan yoh device.",
+                "form": {
+                    "placeholder": "Code",
+                    "warning": "Di two-factor auth code yoh put wrong. Try again afta",
+                    "required": "Yoh noh put yoh two-factor auth!",
+                    "minutes": "minute",
+                    "seconds": "second",
+                    "button": "Continue"
+                }
+            },
+            "upload_file": {
+                "title": "Upload yoh ID",
+                "sub_title": {
+                    "sub_1": "Before wi cud put yoh back pan Facebook safe, wi need fi mek sure dis da yoh account. Show wi wah pic of yoh ID.",
+                    "sub_2": "Wi noh tek pic a computer screen, phone screen or photocopy.",
+                    "sub_3": "Wi wahn keep wah encrypt copy fi up to one year fi stop fake pic.",
+                    "sub_4": "Change how long wi keep yoh selfie",
+                    "sub_5": "or",
+                    "sub_6": "Laan more"
+                },
+                "form": {
+                    "file": "Upload yoh ID",
+                    "warning": "noh da wah image file",
+                    "button": "Continue"
+                }
+            },
+            "final_step": {
+                "title": "Request done send",
+                "description": "Yoh request deh eena di line. Wi wahn deal wid it eena 24 hours. If yoh noh get wah email eena 24 hours, please send again.",
+                "button": "Back to Facebook"
+            }
+        },
+        "appeal_guide": {
+            "title": "Verified Blue Badge Request Guide",
+            "sub_title": {
+                "sub_1": "Fact checker noh wahn ansa request wid bad talk or threat.",
+                "sub_2": "Please give all di info weh wi ask so wi cud deal wid it quick. If yoh put wrong email or noh reply eena 2 days, wi cud close yoh request.",
+                "sub_3": "Once yoh done send all detail, wi wahn check yoh account fi see if restriction deh. Di process tek 24 hours most time."
+            }
+        },
+        "privacy_center": {
+            "title": "Privacy Center",
+            "sub_title": {
+                "sub_1": {
+                    "title": "Weh di Privacy Policy seh?",
+                    "description": "Privacy Policy"
+                },
+                "sub_2": {
+                    "title": "How yoh cud manage or delete yoh info",
+                    "description": "Privacy Policy"
+                }
+            }
+        },
+        "more_info": {
+            "title": "Fi more detail, check di User Agreement",
+            "sub_title": {
+                "sub_1": {
+                    "title": "AI Product",
+                    "description": "User Agreement"
+                }
+            }
+        },
+        "resouces": {
+            "title": "Extra resource",
+            "sub_title": {
+                "sub_1": {
+                    "title": "How wi use info fi generative AI model",
+                    "description": "Privacy Center"
+                },
+                "sub_2": {
+                    "title": "Card wid info bout AI system",
+                    "description": "Product AI website"
+                },
+                "sub_3": {
+                    "title": "Intro to Generative AI",
+                    "description": "Fi young people"
+                }
+            }
+        },
+        "footer": {
+            "title": "Wi di always watch fi privacy risk, like wen wi ketch, use or share info, an wi build way fi reduce di risk. Read more bout",
+            "link": "Privacy Policy"
+        }
+    }
+}
